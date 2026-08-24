@@ -94,8 +94,8 @@ router.put('/:id', (req, res, next) => {
 
     const existingTask = tasks[index];
     const updatedTask = {
+      ...exitingTask,
       ...req.body,
-      ...existingTask,
       updatedAt: new Date().toISOString(),
     };
 
